@@ -151,6 +151,8 @@ The library needs to track its books, members, and who has borrowed what. They h
 4. [ Paralims Vs Concurrency ](https://www.youtube.com/watch?v=mFa8dO96kGM&pp=ygUecGFyYWxpbXMgdnMgY29uY3VycmVuY3kgYXJhYmlj)
 
 
+`Task` -> write a linkedin post on what have you been understand from this step.
+
 ---
 
 ### What's Next ?
